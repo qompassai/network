@@ -1,3 +1,8 @@
+---
+origin_lane: qompassai
+content_label: sfw
+---
+
 # Wave-1 tail bundle (Decision 6) — 2026-10-17
 
 `nftables/nftables.conf` curatively rebuilt: the pasted live ruleset
